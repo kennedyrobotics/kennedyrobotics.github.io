@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KR Nutrition Console for Windows</title>
+  <meta name="description" content="KR Nutrition Console: a free Windows app for nutritionists to follow clients' progress, set weekly calorie targets and share graphs.">
+  <link rel="icon" href="/assets/krnutrition-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <style>
+    code { background: var(--surface); border-radius: 6px; padding: 1px 6px; font-size: 0.92em; word-break: break-all; }
+    .shot { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <header><a href="/">Kennedy Robotics</a></header>
+  <main>
+    <div class="hero">
+      <img src="/assets/krnutrition-icon.png" alt="KR Nutrition app icon">
+      <div>
+        <h1>KR Nutrition Console</h1>
+        <p class="lead">Follow your clients’ progress, agree on next week’s calories and share the graphs. A free Windows app
+          for nutritionists. No account, no ads, no tracking.</p>
+      </div>
+    </div>
+
+    <p><a class="button" href="KR-Nutrition-Console-Setup-0.1.0.exe" download>Download for Windows</a></p>
+    <p class="muted">Version 0.1.0, an early version · Windows 10 (version 1809 or later) or 11, 64-bit · 43 MB · free<br>
+      SHA-256: <code>03BA1BAEF1EA68E568713DDABC7E944280CA564E47A13BAE70487A2F743F0807</code></p>
+
+    <p><img class="shot" src="dashboard.png" width="1262" height="480" alt="The dashboard, listing three made-up clients with their weight, target and stress score"></p>
+    <p class="muted">The dashboard, with made-up clients.</p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Dashboard</h3>
+        <ul>
+          <li>Every client, with those who need something first</li>
+          <li>Check-ins due and targets to set</li>
+          <li>Weight, pace and stress at a glance</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Questionnaire</h3>
+        <ul>
+          <li>Age, sex, height, weight, daily life and exercise</li>
+          <li>Simple checklists for lifestyle and things to check first</li>
+          <li>BMR, PAL, TDEE and macros as you go</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Weekly target</h3>
+        <ul>
+          <li>Change calories by a percentage from week to week</li>
+          <li>Macros start at 40% protein, 30% fat, 30% carbs, and you can change them</li>
+          <li>A lowest target for each client</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Health stress score</h3>
+        <ul>
+          <li>From heart rate variability, resting heart rate and sleep</li>
+          <li>Compared with the client’s own normal</li>
+          <li>Type readings in, or paste many days at once</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Review and share</h3>
+        <ul>
+          <li>Weight, calorie, waist and stress graphs</li>
+          <li>A PDF report to send to the client</li>
+          <li>Your private notes are never in it</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>Install</h2>
+    <ol>
+      <li>Download and open <strong>KR-Nutrition-Console-Setup-0.1.0.exe</strong>.</li>
+      <li>Windows may say “Windows protected your PC”, because the program isn’t code-signed yet. Choose
+        <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+      <li>Choose to install for just you (no administrator rights needed) or for everyone on the PC.</li>
+    </ol>
+    <p>Uninstalling removes the program but leaves your client records.</p>
+
+    <h2>KR Nutrition for iPhone</h2>
+    <p>A pocket version for the nutritionist is being made. It isn’t available yet. It will swap clients with the console
+      in password-protected files.</p>
+
+    <h2>Common questions</h2>
+    <p><strong>Where are client records kept?</strong><br>
+      Only on your PC, in your Windows user folder. They aren’t encrypted there, so use a Windows password and turn on
+      BitLocker or device encryption. See the <a href="/krnutrition/privacy/">privacy policy</a>.</p>
+    <p><strong>Is there a backup?</strong><br>
+      Not automatically. Use Send and receive to save every client to one password-protected file, and keep it somewhere
+      safe. A forgotten password can’t be recovered.</p>
+    <p><strong>How are the figures worked out?</strong><br>
+      BMR uses the Mifflin–St Jeor formula, for adults. PAL starts from the lifestyle table in the
+      <a href="https://www.eatforhealth.gov.au/nutrient-reference-values/nutrients/dietary-energy">Australian nutrient reference
+      values</a> and adds exercise with our own scaling, or you can enter your own. TDEE is BMR × PAL.</p>
+    <p><strong>What does the stress score mean?</strong><br>
+      It runs from 0 to 100, and an ordinary day is about 31. It needs at least 7 earlier days of readings. It shows how a
+      day compares with that person’s last 60 days, and isn’t a measure of mental health.</p>
+
+    <h2>Support</h2>
+    <p>Questions or problems: email
+      <a href="mailto:kennedyrobotics@bigpond.com?subject=KR%20Nutrition%20Console">kennedyrobotics@bigpond.com</a>. Please
+      don’t send client details.</p>
+
+    <div class="note">
+      <strong>Not medical advice.</strong> All figures are estimates to support a professional’s own judgement. They are not a
+      diagnosis, and KR Nutrition Console is not a medical device.
+    </div>
+
+    <p class="muted"><a href="/krnutrition/privacy/">Privacy policy</a></p>
+  </main>
+  <footer>
+    <p>KR Nutrition Console is made by Kennedy Robotics, the trading name of Robert Kennedy, Australia.</p>
+    <p>Windows and BitLocker are trademarks of the Microsoft group of companies. iPhone is a trademark of Apple Inc., registered
+      in the U.S. and other countries and regions.</p>
+  </footer>
+</body>
+</html>
